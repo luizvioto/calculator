@@ -110,20 +110,32 @@ buttons.addEventListener("click", (e) => {
             display += "0";
             break;
         case "plus":
-            if(tokens === 0 || tokens >=2) break;
+            if(tokens === 0 || tokens ==2) break;
             if(tokens==1) tokens++;
+            if(tokens==3){
+                display = operate(display);
+                tokens = 2;
+            }
             display += " + ";
             floatFlag = false;
             break;
         case "minus":
-            if(tokens === 0 || tokens >=2) break;
+            if(tokens === 0 || tokens ==2) break;
             if(tokens==1) tokens++;
+            if(tokens==3){
+                display = operate(display);
+                tokens = 2;
+            }
             display += " - ";
             floatFlag = false;
             break;
         case "divide":
-            if(tokens === 0 || tokens >=2) break;
+            if(tokens === 0 || tokens ==2) break;
             if(tokens==1) tokens++;
+            if(tokens==3){
+                display = operate(display);
+                tokens = 2;
+            }
             display += " / ";
             floatFlag = false;
             break;
@@ -133,8 +145,12 @@ buttons.addEventListener("click", (e) => {
             floatFlag = true;
             break;
         case "multiply":
-            if(tokens === 0 || tokens >=2) break;
+            if(tokens === 0 || tokens ==2) break;
             if(tokens==1) tokens++;
+            if(tokens==3){
+                display = operate(display);
+                tokens = 2;
+            }
             display += " * ";
             floatFlag = false;
             break;
