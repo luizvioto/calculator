@@ -179,6 +179,7 @@ buttons.addEventListener("click", (e) => {
             }
             display += " + ";
             floatFlag = false;
+            resultFlag = false;
             break;
         case "minus":
             if(tokens === 0 || tokens ==2) break;
@@ -189,6 +190,7 @@ buttons.addEventListener("click", (e) => {
             }
             display += " - ";
             floatFlag = false;
+            resultFlag = false;
             break;
         case "divide":
             if(tokens === 0 || tokens ==2) break;
@@ -199,11 +201,13 @@ buttons.addEventListener("click", (e) => {
             }
             display += " / ";
             floatFlag = false;
+            resultFlag = false;
             break;
         case "float":
             if(tokens === 0 || tokens ==2 || floatFlag==true) break;
             display += ".";
             floatFlag = true;
+            resultFlag = false;
             break;
         case "multiply":
             if(tokens === 0 || tokens ==2) break;
@@ -214,11 +218,13 @@ buttons.addEventListener("click", (e) => {
             }
             display += " * ";
             floatFlag = false;
+            resultFlag = false;
             break;
         case "clear":
             display = "";
             tokens = 0;
             floatFlag = false;
+            resultFlag = false;
             break;
         case "equal":
             display = operate(display);
