@@ -65,48 +65,109 @@ function operate(display){
 
 let tokens = 0;
 let floatFlag = false;
+let resultFlag = false;
 let display = "";
 
 buttons.addEventListener("click", (e) => {
     switch(e.target.id){
         case "one": 
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "1";
             break;
         case "two":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "2";
             break;
         case "three":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "3";
             break;
         case "four":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "4";
             break;
         case "five":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "5";
             break;
         case "six":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "6";
             break;
         case "seven":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "7";
             break;
         case "eight":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "8";
             break;
         case "nine":
             if(tokens==0 || tokens==2) tokens++;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "9";
             break;
         case "zero":
             if(tokens === 0) break;
+            if(resultFlag==true){
+                display = "";
+                tokens = 1;
+                floatFlag = false;
+                resultFlag = false;
+            }
             display += "0";
             break;
         case "plus":
@@ -162,6 +223,7 @@ buttons.addEventListener("click", (e) => {
         case "equal":
             display = operate(display);
             tokens = 1;
+            resultFlag = true;
             break;
     }
 
